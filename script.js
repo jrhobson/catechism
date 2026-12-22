@@ -30,6 +30,16 @@ document.addEventListener('DOMContentLoaded', () => {
             ]
         },
         {
+            name: 'The Creed',
+            id: 'creed-group',
+            isOpen: false, // Default to closed
+            files: [
+                { name: 'First Article: Creation', filename: 'creed/1st.mp3', htmlContent: '<b>I believe in God, the Father Almighty, Maker of heaven and earth.</b><br><em>What does this mean?&nbsp;</em>I believe that God has made me and all creatures; that He has given me my body and soul, eyes, ears, and all my members, my reason and all my senses, and still takes care of them.<br>He also gives me clothing and shoes, food and drink, house and home, wife and children, land, animals, and all I have. He richly and daily provides me with all that I need to support this body and life.<br>He defends me against all danger and guards and protects me from all evil.<br>All this He does only out of fatherly, divine goodness and mercy, without any merit or worthiness in me. For all this it is my duty to thank and praise, serve and obey Him.<br>This is most certainly true.' },
+                { name: 'Second Article: Redemption', filename: 'creed/2nd.mp3', htmlContent: '<b>And in Jesus Christ, His only Son, our Lord, who was conceived by the Holy Spirit, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, died and was buried. He descended into hell. The third day He rose again from the dead. He ascended into heaven and sits at the right hand of God, the Father Almighty. From thence He will come to judge the living and the dead.</b><br><em>What does this mean?&nbsp;</em>I believe that Jesus Christ, true God, begotten of the Father from eternity, and also true man, born of the Virgin Mary, is my Lord,<br>who has redeemed me, a lost and condemned person, purchased and won me from all sins, from death, and from the power of the devil; not with gold or silver, but with His holy, precious blood and with His innocent suffering and death,<br>that I may be His own and live under Him in His kingdom and serve Him in everlasting righteousness, innocence, and blessedness, just as He is risen from the dead, lives and reigns to all eternity.<br>This is most certainly true.' },
+                { name: 'Third Article: Sanctification', filename: 'creed/3rd.mp3', htmlContent: '<b>I believe in the Holy Spirit, the holy Christian church, the communion of saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen.</b><br><em>What does this mean?&nbsp;</em>I believe that I cannot by my own reason or strength believe in Jesus Christ, my Lord, or come to Him; but the Holy Spirit has called me by the Gospel, enlightened me with His gifts, sanctified and kept me in the true faith.<br>In the same way He calls, gathers, enlightens, and sanctifies the whole Christian church on earth, and keeps it with Jesus Christ in the one true faith.<br>In this Christian church He daily and richly forgives all my sins and the sins of all believers.<br>On the Last Day He will raise me and all the dead, and give eternal life to me and all believers in Christ.<br>This is most certainly true.' },
+            ]
+        },
+        {
             name: 'Other Audio',
             id: 'other-audio-group',
             isOpen: false, // Default to closed
